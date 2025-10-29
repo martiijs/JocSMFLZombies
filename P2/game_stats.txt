@@ -1,0 +1,4 @@
+score: 0
+High Score: 0
+Zombies Killed: 0
+Pickups Collected: 11
